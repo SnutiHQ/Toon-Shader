@@ -159,7 +159,7 @@ namespace AwesomeToon {
             float inView = 1.1f;
             float dist;
 
-            if (!light.isActiveAndEnabled) {
+            if (!light) {
                 lightSet.atten = 0f;
                 return lightSet;
             }
