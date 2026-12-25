@@ -1,5 +1,5 @@
 # Awesome Toon Shader
-A character focused Toon Shader for Unity using Shader Graph. Using a C# helper script on the object to supply lighting data to the material, making it flexible and programmable. While it's not the most optimised and ideal approach for every scenario, it's a different take on toon shading and passing lighting data.
+A character-focused Toon Shader for Unity using Shader Graph. Using a C# helper script on the object to supply lighting data to the material, making it flexible and programmable. While it's not the most optimised and ideal approach for every scenario, it's a different take on toon shading and passing lighting data.
 
 Improvements, forks and pull requests are welcome. Be sure to check out the tutorial to follow the process of building this shader from scratch.
 
@@ -14,10 +14,10 @@ How to build this shader from scratch:
 - Supports multiple light sources and types.
 - Adjustable shading bands.
 - Beautiful gloss and Fresnel effects.
-- Shade detection with Raycasting ("faking" reciving shadows on an unlit material).
+- Shade detection with Raycasting ("faking" receiving shadows on an unlit material).
 
 ### Drawbacks
-- Not ideal for enviroment shading (In it's current configuration, could be repurposed to work better).
+- Not ideal for environment shading (In its current configuration, could be repurposed to work better).
 - Doesn't receive shadows directly, but fakes it by turning light sources off/on, by testing visibility with raycasting.
 - Lighting is relative to the mesh center rather than the mesh surface position. This difference is usually not noticable, apart from when you are standing on top of a light source.
 
@@ -40,7 +40,7 @@ If the `Awesome Toon Sub` node is not found in the `Awesome Toon` shader, delete
 
 ![](./Gifs/Fix-SubGraph.gif)
 
-### Everything looks bright and washedout
+### Everything looks bright and washed out
 
 Depending on the lighting setup of your scene, you might have to delete the "Baked GI" node for things to look right.
 
@@ -48,6 +48,6 @@ Depending on the lighting setup of your scene, you might have to delete the "Bak
 
 ### Shade detection doesn't work
 
-Raycasts need a mask to work, set it to `Default` and add other relevant layers to the mark for it to detect if light sources are obstructed.
+Raycasts need a mask to work, set it to `Default` and add other relevant layers to the mask for it to detect if light sources are obstructed.
 
 ![](./Gifs/Fix-Raycast.png)
